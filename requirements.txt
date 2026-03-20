@@ -29,7 +29,7 @@ ptyprocess==0.7.0
     # via pexpect
 pygments==2.11.2
     # via ipython
-sqlparse==0.4.2
+sqlparse==0.5.4
     # via django
 traitlets==5.1.1
     # via ipython
